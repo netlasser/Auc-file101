@@ -1,0 +1,20 @@
+{
+  "routes": [
+    { "path": "/", "name": "Home" },
+    { "path": "/flights", "name": "Flight Tickets" },
+    { "path": "/visa", "name": "Visa Assistance" },
+    { "path": "/tours", "name": "Tour Packages" },
+    { "path": "/hotels", "name": "Hotels & Lodging" },
+    { "path": "/car-rental", "name": "Car Rental & 4WD" },
+    { "path": "/contact", "name": "Contact & Inquiry" },
+    { "path": "/about", "name": "About Us" },
+    { "path": "/guides", "name": "Travel Guides" },
+    { "path": "/guides/international-travel-checklist", "name": "Guide: International Travel Checklist" },
+    { "path": "/guides/student-travel-preparation", "name": "Guide: Student Travel Preparation" },
+    { "path": "/guides/visa-document-preparation", "name": "Guide: Visa Document Preparation" },
+    { "path": "/guides/family-travel-advice", "name": "Guide: Family Travel Advice" },
+    { "path": "/faq", "name": "Frequently Asked Questions" },
+    { "path": "/privacy", "name": "Privacy Policy" },
+    { "path": "/terms", "name": "Terms and Conditions" }
+  ]
+}

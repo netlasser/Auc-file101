@@ -1,0 +1,124 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-jakarta), var(--font-ethiopic), ui-sans-serif, system-ui, sans-serif;
+  --font-ethiopic: var(--font-ethiopic), var(--font-jakarta), sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-brand-blue: var(--brand-blue);
+  --color-surface: var(--surface);
+  --color-whatsapp: var(--whatsapp);
+  --color-success: var(--success);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  color-scheme: light;
+  --background: #ffffff;
+  --foreground: #141a2e;
+  --card: #ffffff;
+  --card-foreground: #141a2e;
+  --popover: #ffffff;
+  --popover-foreground: #141a2e;
+  --primary: #003580;
+  --primary-foreground: #ffffff;
+  --brand-blue: #0071c2;
+  --secondary: #f6f7f9;
+  --secondary-foreground: #141a2e;
+  --surface: #f6f7f9;
+  --muted: #f6f7f9;
+  --muted-foreground: #5c6578;
+  --accent: #eaf2fb;
+  --accent-foreground: #003580;
+  --gold: #feba02;
+  --gold-foreground: #191e3b;
+  --whatsapp: #128c4a;
+  --success: #1a7f4b;
+  --destructive: #c81e1e;
+  --border: #e4e7ec;
+  --input: #cdd3dc;
+  --ring: #0071c2;
+  --radius: 0.375rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground;
+    text-rendering: optimizeLegibility;
+  }
+  :lang(am) {
+    font-family: var(--font-ethiopic);
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@keyframes eagle-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes eagle-fade-in {
+  from {
+    opacity: 0;
+    transform: scale(1.02);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Motion runs only when the visitor has not asked for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .animate-eagle-fade-up {
+    animation: eagle-fade-up 0.6s cubic-bezier(0.165, 0.84, 0.44, 1) both;
+  }
+  .animate-eagle-fade-in {
+    animation: eagle-fade-in 0.8s ease both;
+  }
+}
